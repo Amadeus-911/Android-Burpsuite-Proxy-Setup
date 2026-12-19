@@ -1,7 +1,9 @@
 # Android-Burpsuite-Proxy-Setup
 
+For Android 7+ 
 
-Here is a complete, reusable step-by-step guide tailored to your setup (**Burp Suite at `127.0.0.1:8082`**, **`burp.der`**, and an **Android 11 / SDK 30 emulator** where `/system` is read-only and `-writable-system` fails to boot).
+
+(**Burp Suite at `127.0.0.1:8082`**, **`burp.der`**, and an **Android 11 / SDK 30 emulator** where `/system` is read-only and `-writable-system` fails to boot).
 
 ---
 
